@@ -125,7 +125,7 @@ BarRank.DEFAULT_UI = {
     "dialogs": {
       "popup": ["timedisplay", "colors", "markercontrols", "moreoptions"],
       "sidebar": ["timedisplay", "colors", "markercontrols"],
-      "moreoptions": ["opacity", "speed", "colors", "repeat", "technical", "presentation", "about"]
+      "moreoptions": ["opacity", "speed", "colors", "repeat", "technical", "presentation", "dataexport", "about"]
     },
     "markercontrols": {
       "disableSlice": true,
